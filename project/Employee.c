@@ -8,17 +8,17 @@ typedef struct {
     char designation[50];
     char phone[15];
     char email[50];
-    char department[30]; // Like: IT, HR, Finance
+    char department[30];
 } Employee;
 
 int main() {
     // Employee list
     Employee employees[] = {
-        {101, "Abrar Nafis", "Software Engineer", "01700000001", "nafis@example.com", "IT"},
-        {102, "Mahmud Hasan", "UI/UX Designer", "01700000002", "hasan@example.com", "IT"},
-        {103, "Sakib Khan", "HR Executive", "01800000001", "sabbir@example.com", "HR"},
-        {104, "Tamim Iqbal", "Accountant", "01900000001", "tamim@example.com", "Finance"},
-        {105, "Rafiqul Islam", "Devops Engineer", "01700000003", "rafiq@example.com", "IT"}
+        {101, "Abrar Nafis", "Software Engineer", "01756783681", "nafis@example.com", "IT"},
+        {102, "Mahmud Hasan", "UI/UX Designer", "01798742352", "hasan@example.com", "IT"},
+        {103, "Sakib Khan", "HR Executive", "01898762341", "sabbir@example.com", "HR"},
+        {104, "Tamim Iqbal", "Accountant", "01908761901", "tamim@example.com", "Finance"},
+        {105, "Rafiqul Islam", "Devops Engineer", "01705678903", "rafiq@example.com", "IT"}
     };
 
     int totalEmployees = sizeof(employees) / sizeof(employees[0]);
@@ -49,7 +49,6 @@ int main() {
     printf("\n write EmployeenID ");
     scanf("%d", &selectedId);
 
-    // Display employee information according to ID
     for (int i = 0; i < totalEmployees; i++) {
         if (employees[i].id == selectedId && strcasecmp(employees[i].department, targetDept) == 0) {
             printf("\n====================================\n");
